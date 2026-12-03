@@ -1604,3 +1604,7 @@ details[open]>summary::after {
   .schedule-table tbody th {width:110px;}
   .cfp-archive>summary {font-size:23px;}
 }
+
+.portrait-martin img {
+  object-position:center 20%;
+}
