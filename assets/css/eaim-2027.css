@@ -664,8 +664,14 @@ h1 span {
   transform-origin:center top;
 }
 
-.portrait-julia img {
-  object-position:50% 38%;
+.portrait-placeholder {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--accent);
+  font-size:64px;
+  font-weight:500;
+  letter-spacing:3px;
 }
 
 .speaker-card h3 {
