@@ -23,7 +23,7 @@ The previous theme's files and downloads are retained for reference, but the 202
 
 Content is based on the submitted EAIM AAAI-27 proposal and the previous workshop website, with submission details updated by the organiser on 3 December 2026.
 
-- The five organisers and keynote speakers Gabriel Vigliensoni and Dominic Thibault come from the proposal. Ilaria Manco (Google DeepMind) joins as the fourth confirmed keynote speaker; her biography and portrait come from [her personal website](https://ilariamanco.com/). Martin Lavallée (SOCAN) replaces Julia Werneburg; his biography was supplied by the organiser and his [LinkedIn profile](https://www.linkedin.com/in/martin-lavall%C3%A9e-45a95242/) is linked from his card. LinkedIn requires sign-in to access his portrait, so an initials placeholder is used pending a supplied photo. Philippe Pasquier is no longer able to join. Backup speakers are not advertised.
+- The five organisers and keynote speakers Gabriel Vigliensoni and Dominic Thibault come from the proposal. Ilaria Manco (Google DeepMind) joins as the fourth confirmed keynote speaker; her biography and portrait come from [her personal website](https://ilariamanco.com/). Martin Lavallée (SOCAN) replaces Julia Werneburg; his biography was supplied by the organiser and his [LinkedIn profile](https://www.linkedin.com/in/martin-lavall%C3%A9e-45a95242/) is linked from his card. His portrait was supplied by the organiser. Philippe Pasquier is no longer able to join. Backup speakers are not advertised.
 - The programme committee section lists all 27 members from [EAIM 2026](https://amaai-lab.github.io/EAIM2026/) and is labelled as last year’s committee. The EAIM 2027 programme committee members will be announced later.
 - The paper submission deadline has been extended from 6 November to **13 November 2026 at 23:59 AoE (UTC−12)**. Submissions are now closed; the original deadline remains struck through in the dates section.
 - Reviews start after 13 November 2026 and are due on 29 November 2026. Decisions will be announced by 2 December 2026. Camera-ready: 14 January 2027.
@@ -52,5 +52,6 @@ Portraits are used to identify the invited keynote speakers. Copyright remains w
 | Ilaria Manco | [Personal website](https://ilariamanco.com/); [linked profile portrait](https://avatars.githubusercontent.com/u/32579635?v=4) |
 | Gabriel Vigliensoni | [Artist's biography](https://vigliensoni.com/about/); photograph by **Gab del Canto** |
 | Dominic Thibault | [Université de Montréal research profile](https://recherche.umontreal.ca/chercheur/is/in32060/) |
+| Martin Lavallée | Portrait supplied by the organiser; [LinkedIn profile](https://www.linkedin.com/in/martin-lavall%C3%A9e-45a95242/) |
 | Julia Werneburg (retained asset, no longer displayed) | [Digital Media at the Crossroads speaker biography](https://www.digitalmediaatthecrossroads.com/speakers.php) |
 | Abstract hero artwork | Original vector illustration created for EAIM 2027 |
