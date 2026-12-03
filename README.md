@@ -21,18 +21,20 @@ The previous theme's files and downloads are retained for reference, but the 202
 
 ## Content sources and pending updates
 
-Content is based on the submitted EAIM AAAI-27 proposal and the previous workshop website, with submission details updated by the organiser on 16 November 2026.
+Content is based on the submitted EAIM AAAI-27 proposal and the previous workshop website, with submission details updated by the organiser on 3 December 2026.
 
 - The five organisers and three keynote speakers come from the proposal. Ilaria Manco (Google DeepMind) joins as the fourth confirmed keynote speaker; her biography and portrait come from [her personal website](https://ilariamanco.com/). Philippe Pasquier is no longer able to join. Backup speakers are not advertised.
 - The programme committee section lists all 27 members from [EAIM 2026](https://amaai-lab.github.io/EAIM2026/) and is labelled as last year’s committee. The EAIM 2027 programme committee members will be announced later.
-- The paper submission deadline has been extended from 6 November to **13 November 2026 at 23:59 AoE (UTC−12)**. An announcement appears above the hero, and the original deadline is struck through in the dates section.
-- Reviews start after 13 November 2026 and are due on 29 November 2026. Decisions will be announced by 2 December 2026. Camera-ready: January 2027, exact date TBD.
-- [AAAI's workshop call](https://aaai.org/conference/aaai/aaai-27/workshops-call/) confirms the 22–23 February 2027 workshop window, in-person presentations, and AAAI's responsibility for logistics. The exact EAIM day and room remain unannounced.
+- The paper submission deadline has been extended from 6 November to **13 November 2026 at 23:59 AoE (UTC−12)**. Submissions are now closed; the original deadline remains struck through in the dates section.
+- Reviews start after 13 November 2026 and are due on 29 November 2026. Decisions will be announced by 2 December 2026. Camera-ready: 14 January 2027.
+- EAIM takes place on 23 February 2027, as confirmed by the organiser. [AAAI's workshop programme](https://aaai.org/conference/aaai/aaai-27/workshop-program/) lists Palais des congrès, Montréal as the workshop venue. Room: TBD. Presentations are in person, with registration through AAAI.
 - Submissions use the [EAIM 2027 OpenReview portal](https://openreview.net/group?id=AAAI.org/2027/Workshop/EAIM).
-- The schedule section is commented out in `index.html`. There is no visible schedule navigation item.
-- Papers must be 8–11 pages, excluding references. PMLR format and anonymous review follow the previous EAIM CFP. The EAIM PMLR submission template is available on [Overleaf](https://www.overleaf.com/latex/templates/eaim-template/crzqhsvtpkhn) and as a [ZIP download](EAIM_template.zip). The PMLR volume number in the template will be provided upon acceptance.
+- A provisional 08:30–17:00 schedule appears in Workshop details after the overview. It includes four 40-minute keynotes, two batches of nine five-minute paper overviews, two 40-minute poster sessions, a one-hour lunch, breaks, a provisional panel and networking. All times are local to Montréal (EST, UTC−5). Speaker order and paper assignments are unconfirmed.
+- The original CFP is collapsed by default after the FAQ as “07 / CFP archive”. The header and hero now direct visitors to the workshop details.
+- Accepted-author guidance covers reviewer feedback, the 14 January deadline, PMLR Volume 354, appendices in the same camera-ready PDF, and registration/presentation requirements.
+- Papers must be 8–11 pages, excluding references. PMLR format and anonymous review follow the previous EAIM CFP. The EAIM PMLR submission template is available on [Overleaf](https://www.overleaf.com/latex/templates/eaim-template/crzqhsvtpkhn) and as a [ZIP download](EAIM_template.zip). For the camera-ready paper, replace `YYY` in the template’s volume field with `354`.
 - Submitters must disclose in the paper’s acknowledgements or methodology section any use of generative AI tools to produce substantial portions of the writing, analysis, or figures. Authors remain fully responsible for correctness, originality and integrity.
-- PMLR publication for 2027 is confirmed. Accepted papers will be published as archival contributions in a PMLR volume, in accordance with PMLR guidelines. [Volume 303](https://proceedings.mlr.press/v303/) is the published 2026 volume.
+- PMLR publication for 2027 is confirmed. Accepted papers will be published as archival contributions in PMLR Volume 354, in accordance with PMLR guidelines. [Volume 303](https://proceedings.mlr.press/v303/) is the published 2026 volume.
 - Preprints may be posted during review, but their template must contain no PMLR references. The EAIM submission must remain anonymous.
 - Appendices are discouraged at initial submission. Essential appendices should be submitted separately as supplementary material in a single ZIP file; the paper must remain within the 11-page limit, excluding references. Appendices may be incorporated into the camera-ready paper after review, alongside revisions in response to reviewer feedback.
 - The registration FAQ links to [AAAI registration](https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/). Registration, fees, payment, refund and policy questions are directed to AAAI, before the workshop contact is displayed.
